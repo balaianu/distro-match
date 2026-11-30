@@ -1,6 +1,6 @@
 {
   "name": "distro-match",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A guided wizard to help users find the perfect Linux distribution",
   "type": "module",
   "repository": {
