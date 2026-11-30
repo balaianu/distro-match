@@ -177,7 +177,7 @@
   {
     "id": "pop-os",
     "name": "Pop!_OS",
-    "version": "24.04 LTS",
+    "version": "26.04 LTS",
     "experience_level": ["beginner", "intermediate"],
     "use_cases": ["general_desktop", "development", "gaming"],
     "min_ram_gb": 4,
